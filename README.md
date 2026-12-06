@@ -43,11 +43,6 @@ Comparing each feature with the disorder type showed that **the class mix is alm
 
 **Honest reading:** about 51% of patients have a mitochondrial disorder, so always predicting that class would already score about 51%. The model is only slightly better than this baseline. That matches the exploration: the individual features carry little information about the disorder type. Accuracy alone also hides how the small multifactorial class is handled.
 
-## What I'd do next
-- Report **per-class precision, recall and macro-F1** and a confusion matrix, not only accuracy.
-- Do the imputation **inside a pipeline fitted on the training set only**, to avoid information leaking from the test set.
-- Try **class weights** and **tree-based models** (Random Forest, gradient boosting), and check feature importance.
-
 ## How to run
 ```bash
 pip install -r requirements.txt
